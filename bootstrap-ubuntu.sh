@@ -1,9 +1,11 @@
 #!/bin/bash
-# bootstrap.sh is a basic startup script for Vagrant VMs and other
-# development type machines.
-# jb, 11-2023
+# bootstrap.sh is a basic startup script for debian based linux machines, usually headless
+# this script configures a few basic settings for both root and the current user
+#    and installs my commonly used packages
+# jb, 2023 - 2026
 
-basePackages="tmux vim neovim curl htop gnupg2 git tree software-properties-common lsof"
+
+basePackages="tmux vim neovim curl htop gnupg2 git tree lsof"
 workstationPackages="ripgrep fzf ranger screen cmake graphviz gcc git-lfs rsync zsh libreadline-dev"
 HOMEDIR="/root"
 
