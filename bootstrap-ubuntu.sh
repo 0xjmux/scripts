@@ -6,8 +6,8 @@
 # jb, 2023 - 2026
 
 
-basePackages="tmux vim neovim curl htop gnupg2 git tree lsof"
-workstationPackages="ripgrep fzf ranger screen cmake graphviz gcc git-lfs rsync zsh libreadline-dev"
+basePackages="tmux vim neovim curl htop gnupg2 git tree lsof ranger screen rsync gcc"
+workstationPackages="ripgrep fzf cmake graphviz git-lfs zsh libreadline-dev"
 
 # configure_home appends basic .bashrc and .vimrc settings in the given home directory
 # usage: configure_home <home_directory>
